@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Muhammet Yıldırım 👋</h1>
+<h1 align="left">Hi, I'm Muhammet Yıldırım 👋</h1>
 
 <p align="left">
   I taught myself and built every project from scratch over the past 8+ years designing and coding sleek, secure, and user-focused desktop, web and mobile applications.
